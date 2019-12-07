@@ -1,6 +1,4 @@
-### TBHome
-1. Role
-* Frontend
-2. Skill Stack
-* Nodejs
-* Vuejs
+### TBPlace Frontend
+1. Javascript
+2. Nodejs
+3. Vuejs
